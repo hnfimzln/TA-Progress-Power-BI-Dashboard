@@ -38,7 +38,7 @@ This separation meant regional teams could keep using whatever check-in format w
 
 ## 📸 Preview
 
-![Overall traffic-light view — demo data](assets/overall-view-mockup.svg)
+![Overall traffic-light view — demo data]()
 
 *(Recreated with fictional project names, dates, and statuses — layout only, not actual project data.)*
 
