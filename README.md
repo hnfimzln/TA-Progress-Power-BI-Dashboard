@@ -38,13 +38,25 @@ This separation meant regional teams could keep using whatever check-in format w
 
 ## 📸 Preview
 
-<img width="1250" height="613" alt="Screenshot 2026-08-24 143851" src="https://github.com/user-attachments/assets/6a5ac982-8138-47bd-8dc4-d710adb10ee6" />
-<img width="1165" height="625" alt="Screenshot 2026-08-24 150243" src="https://github.com/user-attachments/assets/b9a91c5f-68ec-4b5d-9df1-0051127d9313" />
-<img width="852" height="632" alt="Screenshot 2026-08-24 152748" src="https://github.com/user-attachments/assets/e0be2b8a-4fb7-4dd6-9d54-136109f1d633" />
+> **Note:** This dashboard is a fictionalized recreation for portfolio and demonstration purposes. Project names, dates, statuses, and other figures have been replaced with fictional data.
 
+### 📊 Dashboard Overview
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6a5ac982-8138-47bd-8dc4-d710adb10ee6" alt="Turnaround Progress Dashboard - Overview" width="95%">
+</p>
 
-*(Recreated with fictional project names, dates, and statuses — layout only, not actual project data.)*
+### 🌍 Regional Progress
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9a91c5f-68ec-4b5d-9df1-0051127d9313" alt="Turnaround Progress Dashboard - Regional View" width="95%">
+</p>
+
+### 📈 Analysis & Performance
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e0be2b8a-4fb7-4dd6-9d54-136109f1d633" alt="Turnaround Progress Dashboard - Analysis View" width="80%">
+</p>
 
 ---
 
