@@ -38,7 +38,7 @@ This separation meant regional teams could keep using whatever check-in format w
 
 ## 📸 Preview
 
-<img width="891" height="273" alt="Screenshot 2025-07-22 105113" src="https://github.com/user-attachments/assets/9643f7cf-d5a4-457e-9642-fa9bed960ad6" />
+![Screenshot](images/Screenshot%202026-08-24%20143851.png)
 
 *(Recreated with fictional project names, dates, and statuses — layout only, not actual project data.)*
 
