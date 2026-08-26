@@ -2,7 +2,7 @@
 
 Interactive Power BI dashboard built to track planning, preparation, and execution progress of multiple industrial Turnarounds (TAs) across several operating regions — consolidating scattered weekly reporting into one governed, centralized view for stakeholders.
 
-> **Note on data:** This project was built during my Data Analyst placement at PETRONAS Carigali. To respect data confidentiality, all region names, campaign names, dates, and figures shown here are **fictionalized/generic** and do not reflect real operational data. The write-up below focuses on the data architecture, modeling logic, and analytical approach rather than any proprietary business content.
+> **Note on data:** This project was built during my Protege placement at PETRONAS Carigali. To respect data confidentiality, all region names, campaign names, dates, and figures shown here are **fictionalized/generic** and do not reflect real operational data. The write-up below focuses on the data architecture, modeling logic, and analytical approach rather than any proprietary business content.
 
 ---
 
